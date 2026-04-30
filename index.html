@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Битва героя с монстром</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="game">
+    <h1>⚔️ РЫЦАРЬ VS ОРК ⚔️</h1>
+    <div class="stats">
+        <div class="hero">
+            <h3>🛡️ Рыцарь</h3>
+            <div class="hp-bar"><div class="hp-fill" id="heroFill"></div></div>
+            <p>❤️ <span id="heroHp">100</span> / 100</p>
+            <p>⚔️ атака 12 | 🛡️ броня 2</p>
+        </div>
+        <div class="enemy">
+            <h3>👹 Орк</h3>
+            <div class="hp-bar"><div class="hp-fill" id="enemyFill"></div></div>
+            <p>❤️ <span id="enemyHp">120</span> / 120</p>
+            <p>⚔️ атака 6 | 🛡️ броня 0</p>
+        </div>
+    </div>
+    <button id="startBtn">🔥 НАЧАТЬ БИТВУ 🔥</button>
+    <div class="log-box" id="logBox">
+        <div>Нажмите "Начать битву"</div>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
